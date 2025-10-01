@@ -13,7 +13,7 @@ const Hero = () => {
         <div className="relative h-[1800px] w-full">
             <img src={HG} alt="" className="absolute inset-0 w-full h-full " />
             <img src={Mountain} alt="" className="absolute top-110 w-full h-auto object-contain z-10 contrast-100  brightness-70" />
-            <img src={VG} alt="" className="absolute top-257 w-full h-auto object-contain z-10 contrast-100  brightness-90" />
+            <img src={VG} alt="" className=" absolute top-257 w-full h-auto object-contain z-10 contrast-100  brightness-90" />
 
             {/* Gradient overlay */}
             <div className="absolute inset-0 bg-gradient-to-br from-[#0B1D26]/90 to-white/20 " />

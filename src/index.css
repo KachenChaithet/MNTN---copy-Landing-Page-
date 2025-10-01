@@ -16,6 +16,10 @@
 
 h1 {
   font-family: Chronicle, sans-serif;
+  color: white;
+}
+body {
+  background: #0b1d26;
 }
 
 p {
