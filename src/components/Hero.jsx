@@ -8,12 +8,14 @@ import Silder from '../assets/image/Slider.png'
 import Mountain from '../assets/image/MG.png'
 import VG from '../assets/image/VG.png'
 
-const Hero = () => {
+const Hero = ({ scrollToSection1, scrollToSection2, scrollToSection3 }) => {
+    
+
     return (
         <div className="relative h-[1800px] w-full">
-            <img src={HG} alt="" className="absolute inset-0 w-full h-full " />
+            <img src={HG} alt="" className="absolute inset-0 w-full h-auto " />
             <img src={Mountain} alt="" className="absolute top-110 w-full h-auto object-contain z-10 contrast-100  brightness-70" />
-            <img src={VG} alt="" className=" absolute top-257 w-full h-auto object-contain z-10 contrast-100  brightness-90" />
+            <img src={VG} alt="" className=" absolute top-240 w-full h-auto object-contain z-10 contrast-100  brightness-90" />
 
             {/* Gradient overlay */}
             <div className="absolute inset-0 bg-gradient-to-br from-[#0B1D26]/90 to-white/20 " />
@@ -37,10 +39,10 @@ const Hero = () => {
                         </div>
                         <div className="flex gap-[32px] mt-10">
                             <ul className="text-end font-Gilroy font-bold text-white flex flex-col gap-[40px]">
-                                <li>Start</li>
-                                <li>01</li>
-                                <li>02</li>
-                                <li>03</li>
+                                <li className="cursor-pointer">Start</li>
+                                <li className="cursor-pointer" onClick={scrollToSection1}>01</li>
+                                <li className="cursor-pointer" onClick={scrollToSection2}>02</li>
+                                <li className="cursor-pointer" onClick={scrollToSection3}>03</li>
                             </ul>
                             <img src={Silder} alt="" className="w-[3px] h-[240px]" />
                         </div>
