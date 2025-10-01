@@ -1,0 +1,23 @@
+@font-face {
+  font-family: Chronicle;
+  src: url("../src/assets/font/Chronicle\ Display\ Light\ Italic.otf");
+}
+@font-face {
+  font-family: Gilroy;
+  src: url("../src/assets/font/Gilroy-Light.otf");
+}
+
+@import "tailwindcss";
+
+@theme {
+  --font-Chronicle: Chronicle, "sans-serif";
+  --font-Gilroy: Gilroy, "sans-serif";
+}
+
+h1 {
+  font-family: Chronicle, sans-serif;
+}
+
+p {
+  font-family: Gilroy, sans-serif;
+}
